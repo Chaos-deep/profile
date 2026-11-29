@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>陈知行 · EGC 成员资料</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #fff; color: #17202a;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    font-size: 10.5pt; line-height: 1.55;
+  }
+  .page { width: 210mm; min-height: 297mm; padding: 16mm 17mm 14mm; margin: 0 auto; }
+  header { border-bottom: 2px solid #1f6feb; padding-bottom: 10px; margin-bottom: 14px; }
+  h1 { margin: 0; font-size: 24pt; letter-spacing: .02em; }
+  .role { color: #1f6feb; font-size: 12.5pt; font-weight: 600; margin: 4px 0 6px; }
+  .meta { color: #5b6b7c; font-size: 9.5pt; display: flex; gap: 18px; flex-wrap: wrap; }
+  h2 { font-size: 11pt; color: #1f6feb; margin: 14px 0 6px; letter-spacing: .04em; }
+  p { margin: 4px 0 8px; }
+  ul { margin: 4px 0 8px; padding-left: 16px; }
+  li { margin: 3px 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .box { border: 1px solid #d8e1ea; border-radius: 6px; padding: 9px 11px; background: #f8fafc; }
+  .box h3 { margin: 0 0 4px; font-size: 10pt; color: #1f3b57; }
+  .box p, .box li { font-size: 9.5pt; color: #3c4b5c; }
+  .tag { display: inline-block; font-size: 8.5pt; border: 1px solid #c9d6e2; border-radius: 999px; padding: 1px 7px; margin: 2px 4px 2px 0; color: #3c4b5c; }
+  .note { margin-top: 10px; padding-top: 8px; border-top: 1px solid #e1e8ef; color: #7a8a9a; font-size: 8.5pt; }
+  strong { color: #17202a; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>陈知行</h1>
+  <div class="role">后端 / 平台开发 · Java + Python · AI 辅助全栈</div>
+  <div class="meta">
+    <span>2423820865@qq.com</span>
+    <span>每周可投入约 9 小时</span>
+    <span>工作日晚上 + 周末</span>
+  </div>
+</header>
+
+<p><strong>一句话：</strong>后端 / 平台为主，前端可配合；做过安全平台、时序异常检测、LLM 兜底；教育相关做过学业预警系统。</p>
+
+<h2>与 EGC 相关的经历</h2>
+
+<p><strong>学业预警管理系统</strong>（Java / JSP / SQL Server）</p>
+<ul>
+  <li>学分与成绩查询、分级预警、教师 / 学生视角</li>
+  <li>项目负责人：需求、设计、开发；和成长树 / 学术预警是同一类问题：学生数据 + 规则 + 角色权限</li>
+</ul>
+
+<p><strong>安全一体机</strong>（WiseAgent 框架，Python）</p>
+<ul>
+  <li>Kafka 时序数据 → 15 分钟滑动窗口（10 分钟步长）→ IForest / HBOS / ECOD 三模型投票 → 私有化 LLM 兜底 → 结构化告警</li>
+  <li>负责命令序列场景；按架构师设计实现投票 / LLM 逻辑；提示词调优；按客户 gRPC 协议对接</li>
+  <li>POC → 2026 上半年产品化 → 并入 SIEM 中台</li>
+</ul>
+
+<p><strong>SIEM / SOAR 与 SFM Web Server</strong></p>
+<ul>
+  <li>SOAR：安全事件接入、告警生成、流程编排；递归图 / 状态机；接口设计与文档</li>
+  <li>SFM Web Server：事件模块维护，IOC/SLA、责任人、邮件通知（中台 Notices）</li>
+  <li>微服务协作、接口联调、问题单处理</li>
+</ul>
+
+<h2>在 EGC 里能承担</h2>
+<div class="grid">
+  <div class="box">
+    <h3>可以承担</h3>
+    <ul>
+      <li>后端服务与 API：学生 / 课程 / 订单 / 权限 / 报表</li>
+      <li>数据模型、成长阶段、预警规则、课时统计</li>
+      <li>数据管道 / LLM 交接摘要（二期）</li>
+      <li>前端页面配合，AI 辅助开发</li>
+      <li>接口文档、联调、部署配合</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>不主导</h3>
+    <ul>
+      <li>复杂视觉设计 / 品牌 UI</li>
+      <li>新加坡本地商务、合同、收款</li>
+      <li>客户现场实施</li>
+    </ul>
+  </div>
+</div>
+
+<h2>时间与协作</h2>
+<p>每周约 <strong>9 小时</strong>（保守估计），工作日晚上 + 周末；上班经常到 20:30，排期按实际。可远程协作，按模块交付。</p>
+
+<h2>技术关键词</h2>
+<p>
+  <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Python</span>
+  <span class="tag">Kafka</span><span class="tag">MySQL</span><span class="tag">REST / gRPC</span>
+  <span class="tag">IForest</span><span class="tag">HBOS</span><span class="tag">ECOD</span>
+  <span class="tag">LLM / Prompt</span><span class="tag">微服务</span><span class="tag">AI 辅助开发</span>
+</p>
+
+<div class="note">
+  说明：本页不含任何客户名称与公司内部数据；项目描述已脱敏。这是第一次参与外部项目，报价与合同由项目发起人牵头。
+</div>
+
+</div>
+</body>
+</html>
